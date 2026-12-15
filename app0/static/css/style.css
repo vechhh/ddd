@@ -1,0 +1,557 @@
+@import url('https://fonts.googleapis.com/css2?family=Jeju+Gothic&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Jeju Gothic', sans-serif;
+}
+@font-face {
+  font-family: "Jeju Gothic";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://cdn.jsdelivr.net/gh/koreafonts/fonts@39b0dbea767dfbd60e71e3f450792d64536f7998/JejuGothic/JejuGothic.woff2") format("woff2");
+}
+.specimen { font-family: "Jeju Gothic"; font-weight: 400; font-style: normal; font-synthesis: none; }
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+}
+.headtext{
+    font-family: 'Jeju Gothic', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    width: 992px;
+    background-color: #B597DF;
+    border-radius: 86px;
+    border: none;
+    font-size: 24px;
+    text-decoration: none;
+}
+.headtext > a {
+     text-decoration: none;
+}
+
+.FirstScreen{
+    background-image: url('../img/image%204.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    width: 100%;
+    height: 721px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 114px;
+    font-family: 'JejuGothic';
+    flex-wrap: wrap;
+    align-content: center;
+    margin-bottom: 66px;
+}
+.buttons{
+    display: flex;
+    align-items: center;
+    gap: 54px;
+    margin-top: 134px;
+}
+.que{
+    font-family: 'Jeju Gothic', sans-serif;
+    width: 395px;
+    height: 74px;
+    border: 1px solid #1D0D2A;
+    border-radius: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: #461B68;
+     text-decoration: none;
+}
+.FirstScreen > h1 {
+    font-size: 60px;
+    color: #3F2BA6;
+}
+.cher{
+    width: 395px;
+    height: 74px;
+     border-radius: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    background-color: #461B68;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.komy{
+    width: 100%;
+    max-width: 1280px;
+    height: 749px;
+    background-color: #B597DF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 122px;
+    border-radius: 73px;
+    flex-direction: column;
+    background-position: center;
+    box-sizing: border-box;
+     margin: 0 auto;
+     margin-bottom: 122px;
+}
+.komy > h1 {
+    font-size: 60px;
+    color: #461B68;
+}
+.cards{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40px;
+}
+.card > p {
+    text-align: center;
+    color: #FFFFFF;
+    font-size: 20px;
+}
+.card > h3 {
+    font-size: 30px;
+    color: #461B68;
+}
+.footer {
+    width: 100%;
+    max-width: 1280px;
+    height: 284px;
+    box-sizing: border-box;
+    margin: 0 auto;
+
+    background: #B597DF;
+    border-radius: 40px 40px 0 0;
+
+    display: flex;
+    align-items: flex-start;
+
+    padding: 32px 15px;
+}
+
+.footer-logo {
+    width: 132px;
+    flex-shrink: 0;
+    margin-right: 38px;
+}
+
+.footer-logo img {
+    width: 110px;
+    height: auto;
+}
+
+
+
+.footer-menu a {
+    font-family: 'Jeju Gothic', sans-serif;
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.footer-account {
+    margin-left: auto;
+    margin-right: 45px;
+}
+
+.footer-account img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+.keqc{
+    display: flex;
+    align-content: center;
+    flex-direction: column;
+    justify-content: center;
+    gap:67px ;
+}
+.footer-menu{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 131px;
+}
+.test-page {
+    width: 100%;
+    max-width: 1120px;
+    margin: 30px auto 0;
+    padding: 0 15px;
+    box-sizing: border-box;
+    font-family: 'Jeju Gothic', sans-serif;
+}
+
+
+.test-intro {
+    width: 100%;
+    min-height: 123px;
+    box-sizing: border-box;
+    background-color: #F3F2FC;
+    border-radius: 40px;
+    padding: 20px 27px;
+    margin-bottom: 30px;
+}
+
+.test-intro h1 {
+    color: #B597DF;
+    font-size: 25px;
+    font-weight: normal;
+    margin: 0 0 5px;
+}
+
+.test-intro p {
+    font-size: 14px;
+    margin: 0;
+}
+
+.language-buttons {
+    display: flex;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.language-buttons button {
+    width: 230px;
+    height: 35px;
+    border: none;
+    border-radius: 30px;
+    background-color: #D9D9D9;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.question-card {
+     font-family: 'Jeju Gothic', sans-serif;
+    position: relative;
+    width: 100%;
+    min-height: 510px;
+    box-sizing: border-box;
+    padding: 25px 32px;
+    border-radius: 40px;
+    background-color: #F3F2FC;
+    overflow: hidden;
+     background-image: url('../img/image 9.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 135px;
+}
+
+.question-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.question-header h2 {
+    font-size: 21px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.question-header span {
+    font-size: 12px;
+}
+
+.question-text {
+    font-size: 16px;
+    margin: 15px 0;
+}
+
+
+.question-content {
+    display: flex;
+    position: relative;
+    z-index: 1;
+}
+
+.answers {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: 320px;
+    margin-top: 5px;
+}
+
+.answer {
+    display: flex;
+    align-items: center;
+    width: 280px;
+    min-height: 38px;
+    background-color: #D9D9D9;
+    border-radius: 30px;
+    box-sizing: border-box;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.answer input {
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    min-width: 22px;
+    border-radius: 50%;
+    background-color: white;
+    margin: 0 12px 0 0;
+    cursor: pointer;
+}
+
+.answer input:checked {
+    border: 6px solid #B597DF;
+}
+
+
+
+.next-button {
+    position: absolute;
+    right: 35px;
+    bottom: 25px;
+    width: 145px;
+    height: 48px;
+    border: none;
+    border-radius: 20px;
+    background-color: #4B176D;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    cursor: pointer;
+}
+
+.next-button span {
+    font-size: 27px;
+}
+
+.format-slider {
+    width: 100%;
+    max-width: 1280px;
+    height: 526px;
+    margin: 60px auto 0;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+
+.format-slider-window {
+    width:1056px;
+    height: 526px;
+    overflow: hidden;
+}
+
+
+.format-slider-track {
+    display: flex;
+    gap: 40px;
+    height: 100%;
+    transition: transform 0.5s ease;
+}
+
+
+.format-card {
+    width:1056px;
+    min-width: 1056px;
+    height: 526px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    padding: 17px 24px;
+
+    background-color: #F3F2FC;
+    border-radius: 25px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+.format-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    font-size: 35px;
+    cursor: pointer;
+    z-index: 5;
+}
+
+.format-prev {
+    left: calc(50% - 600px);
+}
+
+.format-next {
+    right: calc(50% - 600px);
+}
+
+
+.format-note {
+    text-align: center;
+    font-family: 'Jeju Gothic', sans-serif;
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+.format-card {
+    padding: 15px 24px;
+}
+
+.format-price {
+    margin-top: auto;
+}
+
+.format-button {
+    margin-top: 6px;
+}
+
+@media (max-width: 600px) {
+    .format-card {
+        width: calc(100vw - 90px);
+    }
+
+    .format-slider-track {
+        gap: 40px;
+    }
+
+    .format-prev {
+        left: 3px;
+    }
+
+    .format-next {
+        right: 3px;
+    }
+
+    .format-arrow {
+        background: #F3F2FC;
+        border-radius: 50%;
+        width: 32px;
+        height: 32px;
+        font-size: 25px;
+    }
+}
+
+.format-card h3{
+    font-size: 25px;
+}
+.format-card p{
+    font-size: 20px;
+}
+.format-price span{
+     font-size: 20px;
+}
+.format-price strong{
+     font-size: 75px;
+}
+.format-price{
+    display: flex;
+    flex-direction: column;
+}
+.teachers-block {
+    width: 1280px;
+    height: 1442px;
+    box-sizing: border-box;
+
+    margin: 0 auto;
+    padding: 55px 80px;
+
+    background-color: #F3F2FC;
+    border-radius: 65px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-bottom: 83px;
+    margin-top: 134px;
+}
+
+
+.teacher-item {
+    width: 100%;
+    height: 320px;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 65px;
+}
+
+
+.teacher-photo {
+    width: 240px;
+    height: 320px;
+    flex-shrink: 0;
+
+    border: 4px solid #B597DF;
+    border-radius: 65px 65px 0 0;
+
+    box-sizing: border-box;
+}
+
+
+.teacher-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding-top: 30px;
+}
+
+.teacher-info p {
+    font-family: 'Jeju Gothic', sans-serif;
+    font-size: 20px;
+    line-height: 1.35;
+
+    color: #111;
+    margin: 0;
+    max-width: 800px;
+}
+
+
+.teacher-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 380px;
+    height: 68px;
+
+    margin-top: 35px;
+
+    background-color: #4B176D;
+    color: white;
+
+    border-radius: 25px;
+    text-decoration: none;
+
+    font-family: 'Jeju Gothic', sans-serif;
+    font-size: 15px;
+}
+.teacher-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 60px 60px 0 0;
+}

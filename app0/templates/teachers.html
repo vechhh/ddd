@@ -1,0 +1,111 @@
+ {% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jeju+Gothic&display=swap" rel="stylesheet">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/style.css'%}">
+</head>
+<body>
+    <header>
+       <a href="{% url 'main' %}"><img src="{% static 'img/logo.png' %}" alt="" width="184" height="123"></a>
+        <div class="headtext">
+            <a href=""><p>о курсах</p></a>
+             <a href="{% url 'teachers' %}"><p>преподаватели</p></a>
+              <a href="{% url 'format' %}"><p>форматы и цены</p></a>
+              <a href="{% url 'bxod' %}"><img src="{% static 'img/line-md_account.png' %}" alt=""></a>
+        </div>
+    </header>
+
+
+<section class="teachers-block">
+
+    <div class="teacher-item">
+        <div class="teacher-photo">
+             <img src="{% static 'img/12.jpg' %}">
+        </div>
+
+        <div class="teacher-info">
+            <p>
+                Анна Смирнова — английский и немецкий языки.
+                Опытный преподаватель, который поможет
+                заговорить на иностранном языке с нуля,
+                преодолеть языковой барьер и полюбить обучение.
+            </p>
+
+            <a href="{% url 'test' %}" class="teacher-button">
+                Записаться на пробный урок
+            </a>
+        </div>
+    </div>
+
+    <div class="teacher-item">
+        <div class="teacher-photo">
+            <img src="{% static 'img/Emily Brent.jpg' %}">
+        </div>
+
+        <div class="teacher-info">
+            <p>
+                Мария Иванова — английский язык.
+                Находит подход к каждому ученику, делает
+                занятия интересными и помогает уверенно
+                применять знания в жизни.
+            </p>
+
+            <a href="{% url 'test' %}" class="teacher-button">
+                Записаться на пробный урок
+            </a>
+        </div>
+    </div>
+
+    <div class="teacher-item">
+        <div class="teacher-photo">
+            <img src="{% static 'img/Rubeus Hagrid.jpg' %}">
+        </div>
+
+        <div class="teacher-info">
+            <p>
+                Алексей Волков — испанский и французский языки.
+                Поможет погрузиться в культуру других стран,
+                освоить живую речь и научиться свободно
+                общаться.
+                <br>
+                Имена вымышленные, их можно заменить на свои.
+            </p>
+
+            <a href="{% url 'test' %}" class="teacher-button">
+                Записаться на пробный урок
+            </a>
+        </div>
+    </div>
+
+</section>
+    
+    <footer class="footer">
+    <div class="footer-logo">
+       <a href="{% url 'main' %}"> <img src="{% static 'img/logo.png' %}" alt="Big Owl"></a>
+    </div>
+
+    <nav class="footer-menu">
+        <div class="keqc">
+        <a href="#courses">о курсах</a> 
+        <a href="{% url 'teachers' %}">преподаватели</a>
+        <a href="{% url 'format' %}">форматы и цены</a>
+     </div>
+      <div class="keqc">
+        <a href="#about">о нас</a> 
+        <a href="#contract">договор оферты</a>
+    </div>
+        <a href="#cases">кейсы учеников</a>
+    </nav>
+
+    <div class="footer-account">
+           <a href="{% url 'bxod' %}"> <img src="{% static 'img/line-md_account.png' %}" alt=""></a>
+    </div>
+</footer>
+</body>
+</html>
