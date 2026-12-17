@@ -11,3 +11,9 @@ def format (request):
     return render(request, 'format.html')
 def teachers (request):
     return render(request, 'teachers.html')
+def bxod (request):
+    return render(request, 'bxod.html')
+def login (request):
+    return render(request, 'login.html')
+def kyrs (request):
+    return render(request, 'kyrs.html')

@@ -14,13 +14,42 @@
     <header>
        <a href="{% url 'main' %}"><img src="{% static 'img/logo.png' %}" alt="" width="184" height="123"></a>
         <div class="headtext">
-            <a href=""><p>о курсах</p></a>
+            <a href="{% url 'kyrs' %}"><p>о курсах</p></a>
              <a href="{% url 'teachers' %}"><p>преподаватели</p></a>
               <a href="{% url 'format' %}"><p>форматы и цены</p></a>
               <a href="{% url 'bxod' %}"><img src="{% static 'img/line-md_account.png' %}" alt=""></a>
         </div>
     </header>
 
+<div class="registration-block">
+    <h2>Регистрация</h2>
+
+    <form method="POST" class="registration-form">
+        {% csrf_token %}
+
+        <div class="registration-field">
+            <label for="username">Логин</label>
+            <input type="text" id="username" name="username">
+        </div>
+
+        <div class="registration-field">
+            <label for="first_name">Имя</label>
+            <input type="text" id="first_name" name="first_name">
+        </div>
+
+        <div class="registration-field">
+            <label for="password">Пароль</label>
+            <input type="password" id="password" name="password">
+        </div>
+
+        <div class="registration-field">
+            <label for="password_repeat">Повторите пароль</label>
+            <input type="password" id="password_repeat" name="password_repeat">
+        </div>
+
+        <button type="submit">Зарегистрироваться</button>
+    </form>
+</div>
 
 
        <footer class="footer">
@@ -30,7 +59,7 @@
 
     <nav class="footer-menu">
         <div class="keqc">
-        <a href="#courses">о курсах</a> 
+        <a href="{% url 'kyrs' %}">о курсах</a> 
         <a href="{% url 'teachers' %}">преподаватели</a>
         <a href="{% url 'format' %}">форматы и цены</a>
      </div>
